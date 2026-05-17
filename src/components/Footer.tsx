@@ -17,7 +17,7 @@ const Footer = () => {
         <div>
           <Image src={Logo} alt="Trihood Films Logo" width={150} className="mb-4" />
           <p className="text-sm text-gray-400 leading-relaxed">
-            Capturing raw emotions & timeless stories — one frame at a time.
+            Capturing raw emotions & timeless stories, one frame at a time.
           </p>
         </div>
 
@@ -28,7 +28,7 @@ const Footer = () => {
             <li><Link href="/" className="hover:text-[#fdb713] transition">Home</Link></li>
             <li><Link href="/about" className="hover:text-[#fdb713] transition">About Us</Link></li>
             <li><Link href="/services" className="hover:text-[#fdb713] transition">Services</Link></li>
-            <li><Link href="/portfolio" className="hover:text-[#fdb713] transition">Portfolio</Link></li>
+            <li><Link href="/portfolio" className="hover:text-[#fdb713] transition">Our Creative Work</Link></li>
             <li><Link href="/publishing-platforms" className="hover:text-[#fdb713] transition">Clients</Link></li>
             <li><Link href="/contact" className="hover:text-[#fdb713] transition">Join Us</Link></li>
           </ul>
@@ -38,8 +38,8 @@ const Footer = () => {
         <div>
           <h4 className="text-[#fdb713] font-semibold text-lg mb-4 uppercase tracking-wider">Contact</h4>
           <ul className="text-sm text-gray-300 space-y-2">
-            <li>Email: <a href="mailto:info@trihoodfilms.com" className="hover:text-[#fdb713] transition">info@trihoodfilms.com</a></li>
-            <li>Phone: <a href="tel:+919999999999" className="hover:text-[#fdb713] transition">+91 99999 99999</a></li>
+            <li>Email: <a href="mailto:trihoodfilmsllp@gmail.com" className="hover:text-[#fdb713] transition">trihoodfilmsllp@gmail.com</a></li>
+            <li>Phone: <a href="tel:+919958934629" className="hover:text-[#fdb713] transition">+91 9958934629</a></li>
             <li>Location: Delhi, India</li>
           </ul>
         </div>

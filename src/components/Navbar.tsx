@@ -33,7 +33,7 @@ const NAV_ITEMS = [
       { href: "/services/humanitarian-services", label: "Humanitarian Services" },
     ],
   },
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Our Creative Work" },
   { href: "/clients", label: "Clients" },
   { href: "/contact", label: "Join us" },
 ];

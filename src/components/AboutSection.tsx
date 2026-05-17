@@ -46,7 +46,7 @@ const AboutSection = () => {
           Our Story
         </h2>
         <p className="text-xl md:text-2xl text-gray-300 italic">
-          Capturing raw emotion — one frame at a time.
+          Capturing raw emotion, one frame at a time.
         </p>
       </motion.div>
 
@@ -63,10 +63,10 @@ const AboutSection = () => {
             About Us
           </h3>
           <p className="text-gray-300 text-lg leading-relaxed mb-4">
-            At <span className="font-semibold text-white">Trihood Films</span>, we believe stories are not just told — they are felt. Founded by <span className="text-white font-medium">Shailesh</span> and <span className="text-white font-medium">Rituraj Anand</span>, our journey began with a lens, a dream, and a desire to move hearts.
+            At <span className="font-semibold text-white">Trihood Films</span>, we believe stories are not just told, they are felt. Founded by <span className="text-white font-medium">Shailesh</span> and <span className="text-white font-medium">Rituraj Anand</span>, our journey began with a lens, a dream, and a desire to move hearts.
           </p>
           <p className="text-gray-400 text-base leading-relaxed">
-            From independent films to brand stories, we capture the unseen — the emotion behind
+            From independent films to brand stories, we capture the unseen, the emotion behind
             every frame, the silence between words, and the truth beyond the script.
           </p>
         </motion.div>
@@ -107,7 +107,7 @@ const AboutSection = () => {
         <IconCard
           icon={<MessageCircle className="w-8 h-8" />}
           title="Director’s Message"
-          description="Let’s create something that resonates far beyond the screen — together."
+          description="Let’s create something that resonates far beyond the screen, together."
           delay={0.3}
         />
       </div>

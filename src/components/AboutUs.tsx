@@ -51,7 +51,7 @@ const AboutUs = () => {
               Trihood Films was born out of a passion for visual storytelling and a fearless vision to challenge the ordinary. Our founders, <span className="text-white font-semibold">Shailesh</span> and <span className="text-white font-semibold">Rituraj Anand</span>, stepped into the industry driven by an undying love for cinema.
             </p>
             <p className="text-gray-400 text-sm md:text-base">
-              What began as a solo dream has blossomed into a vibrant collective of filmmakers, creatives, and change-makers. Today, we’re not just a production house — we are creative partners for brands, NGOs, and institutions looking to share authentic, emotion-driven narratives.
+              What began as a solo dream has blossomed into a vibrant collective of filmmakers, creatives, and change-makers. Today, we’re not just a production house, we are creative partners for brands, NGOs, and institutions looking to share authentic, emotion-driven narratives.
             </p>
           </div>
         </div>
@@ -67,7 +67,7 @@ const AboutUs = () => {
         {
           title: "Our Mission",
           image: MissionImage,
-          desc: "To stay bold, creative, and purpose-driven—turning ideas into impactful stories that engage hearts and elevate every brand we touch."
+          desc: "To stay bold, creative, and purpose driven, turning ideas into impactful stories that engage hearts and elevate every brand we touch."
         }].map((item, i) => (
           <motion.div
             key={i}

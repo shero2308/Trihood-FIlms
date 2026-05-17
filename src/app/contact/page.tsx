@@ -23,13 +23,12 @@ type FormErrors = Partial<Record<keyof FormState, string>>;
 // --- Helpers ---
 const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim());
 
-// Replace with real contact info
 const CONTACT_INFO = {
-  email: "hello@trihoodfilms.com",
-  phone: "+91 9876543210",
-  whatsapp: "+91 9876543210",
-  whatsappLink: "https://wa.me/919876543210",
-  addressLine: "XYZ Street, ABC City, India",
+  email: "trihoodfilmsllp@gmail.com",
+  phone: "+91 9958934629",
+  whatsapp: "+91 9958934629",
+  whatsappLink: "https://wa.me/919958934629",
+  addressLine: "Delhi, India",
 };
 
 export default function Contact() {
@@ -305,8 +304,8 @@ export default function Contact() {
               type="submit"
               disabled={isSending}
               className={`rounded-lg p-3 w-full font-medium transition ${isSending
-                  ? "bg-gray-500 cursor-not-allowed"
-                  : "bg-[#fdb713] text-black hover:scale-105 hover:shadow-lg"
+                ? "bg-gray-500 cursor-not-allowed"
+                : "bg-[#fdb713] text-black hover:scale-105 hover:shadow-lg"
                 }`}
             >
               {isSending ? "Sending..." : "Send"}
@@ -317,10 +316,10 @@ export default function Contact() {
           {result && (
             <p
               className={`mt-4 text-lg ${result.startsWith("✅")
-                  ? "text-green-500"
-                  : result.startsWith("❌")
-                    ? "text-red-500"
-                    : "text-gray-300"
+                ? "text-green-500"
+                : result.startsWith("❌")
+                  ? "text-red-500"
+                  : "text-gray-300"
                 }`}
             >
               {result}

@@ -9,7 +9,7 @@ import { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 const YOUTUBE_VIDEOS = [
-  { id: "itli8isoXQQ", label: "Bhakti Music Shoot – Behind the Scenes" },
+  { id: "itli8isoXQQ", label: "Bhakti Music Shoot, Behind the Scenes" },
   { id: "7168SXKS0_c", label: "Corporate Brand Film Teaser" },
   { id: "UVeloGznItU", label: "NGO Impact Documentary Clip" },
   { id: "a1b2c3d4e5f", label: "Wedding Cinematic Highlights" },
@@ -82,7 +82,7 @@ export default function Portfolio() {
           className="font-kanit text-xl md:text-3xl lg:text-5xl flex items-center gap-2"
           style={{ color: "#fdb713" }}
         >
-          Our Creative Portfolio <VideocamIcon fontSize="large" />
+          Our Creative Work <VideocamIcon fontSize="large" />
         </h1>
         <p className="font-kanit text-lg md:text-2xl lg:text-3xl mt-5 italic max-w-3xl text-gray-300">
           Swipe or use arrows to explore our cinematic projects.
