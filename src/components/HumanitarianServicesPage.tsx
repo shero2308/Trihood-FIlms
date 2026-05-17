@@ -14,7 +14,7 @@ const sections = [
   {
     title: "Documentary-Style Visuals",
     description:
-      "We capture human stories with empathy, elegance, and impact—crafted for NGOs, CSR, and global missions.",
+      "We capture human stories with empathy, elegance, and impact, crafted for NGOs, CSR, and global missions.",
     video: "/videos/humanitarian-doc.mp4",
   },
   {

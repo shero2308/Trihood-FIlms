@@ -14,7 +14,7 @@ const services = [
   {
     title: "Corporate Films",
     description:
-      "Professional films that showcase your company’s vision, values, and culture—crafted with cinematic finesse.",
+      "Professional films that showcase your company’s vision, values, and culture, crafted with cinematic finesse.",
     image: "/images/corporate-film.jpg",
   },
   {
@@ -62,7 +62,7 @@ const CorporateVideosPage = () => {
             transition={{ delay: 0.3, duration: 1 }}
             className="mt-4 text-lg md:text-xl max-w-2xl text-gray-300"
           >
-            Capturing professionalism with creativity—films that elevate your brand presence.
+            Capturing professionalism with creativity, films that elevate your brand presence.
           </motion.p>
         </div>
       </section>
@@ -112,7 +112,7 @@ const CorporateVideosPage = () => {
             Why Corporate Videos Matter?
           </h3>
           <p className="text-gray-400 text-lg leading-relaxed">
-            Corporate films are more than just videos—they are a representation of your brand&apos;s credibility and
+            Corporate films are more than just videos, they are a representation of your brand&apos;s credibility and
             innovation. We help you communicate purpose, professionalism, and passion through cinematic storytelling.
           </p>
         </motion.div>

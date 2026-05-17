@@ -14,7 +14,7 @@ const services = [
   {
     title: "Impactful Documentaries",
     description:
-      "Stories that matter—crafted with depth and emotion to highlight social issues and human experiences.",
+      "Stories that matter, crafted with depth and emotion to highlight social issues and human experiences.",
     image: "/images/documentary-impact.jpg",
   },
   {
@@ -62,7 +62,7 @@ const DocumentaryCSRVideosPage = () => {
             transition={{ delay: 0.3, duration: 1 }}
             className="mt-4 text-lg md:text-xl max-w-2xl text-gray-300"
           >
-            Bringing powerful stories to life—films that spark change, inspire communities, and showcase impact.
+            Bringing powerful stories to life, films that spark change, inspire communities, and showcase impact.
           </motion.p>
         </div>
       </section>

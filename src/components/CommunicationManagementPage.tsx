@@ -14,7 +14,7 @@ const sections = [
   {
     title: "End-to-End Client Communication",
     description:
-      "We handle all client interactions—from first inquiry to final delivery—so you can focus on creating.",
+      "We handle all client interactions, from first inquiry to final delivery, so you can focus on creating.",
     video: "/videos/client-communication.mp4",
   },
   {

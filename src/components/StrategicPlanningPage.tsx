@@ -14,19 +14,19 @@ const services = [
   {
     title: "Creative Vision Mapping",
     description:
-      "We guide your message from concept to clarity—developing story frameworks that align with your goals.",
+      "We guide your message from concept to clarity, developing story frameworks that align with your goals.",
     image: "/images/strategic-vision.jpg",
   },
   {
     title: "Campaign Architecture",
     description:
-      "Structure your video or brand campaign with intentional flow—audience, purpose, and emotional resonance in mind.",
+      "Structure your video or brand campaign with intentional flow, audience, purpose, and emotional resonance in mind.",
     image: "/images/campaign-architecture.jpg",
   },
   {
     title: "Impact-Driven Messaging",
     description:
-      "We shape content that doesn&apos;t just look good—it lands, connects, and inspires people to take action.",
+      "We shape content that doesn&apos;t just look good, it lands, connects, and inspires people to take action.",
     image: "/images/impact-messaging.jpg",
   },
 ];
@@ -106,7 +106,7 @@ const StrategicPlanningPage = () => {
           </h3>
           <p className="text-gray-400 text-lg leading-relaxed">
             Whether you&apos;re launching a documentary, a nonprofit campaign, or a brand story, every shot begins with a strategy.
-            Let&apos;s collaborate on message, medium, and mission—then execute with cinematic impact.
+            Let&apos;s collaborate on message, medium, and mission, then execute with cinematic impact.
           </p>
         </motion.div>
       </section>

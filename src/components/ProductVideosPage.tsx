@@ -62,7 +62,7 @@ const ProductVideosPage = () => {
             transition={{ delay: 0.3, duration: 1 }}
             className="mt-4 text-lg md:text-xl max-w-2xl text-gray-300"
           >
-            From concept to conversion—product videos that sell and inspire confidence.
+            From concept to conversion, product videos that sell and inspire confidence.
           </motion.p>
         </div>
       </section>

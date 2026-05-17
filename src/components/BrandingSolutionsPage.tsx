@@ -14,7 +14,7 @@ const services = [
   {
     title: "Visual Identity Design",
     description:
-      "We create iconic, memorable visual systems—from logos to cinematic brand elements that reflect your ethos.",
+      "We create iconic, memorable visual systems, from logos to cinematic brand elements that reflect your ethos.",
     image: "/images/branding-identity.jpg",
   },
   {
@@ -26,7 +26,7 @@ const services = [
   {
     title: "Content Systems & Templates",
     description:
-      "Cohesive content packages—social media, ad formats, motion graphics—designed to scale your presence consistently.",
+      "Cohesive content packages, social media, ad formats, motion graphics, designed to scale your presence consistently.",
     image: "/images/branding-systems.jpg",
   },
 ];
@@ -105,7 +105,7 @@ const BrandingSolutionsPage = () => {
             Build a Brand That Resonates
           </h3>
           <p className="text-gray-400 text-lg leading-relaxed">
-            We don&apos;t just design visuals—we design emotions. From brand launches to rebrands, our creative team fuses strategy,
+            We don&apos;t just design visuals, we design emotions. From brand launches to rebrands, our creative team fuses strategy,
             story, and visual craft into brands that leave a lasting cinematic impression.
           </p>
         </motion.div>
@@ -127,7 +127,7 @@ const BrandingSolutionsPage = () => {
             Let&apos;s Elevate Your Brand
           </h2>
           <p className="text-gray-300 text-lg mb-6">
-            Partner with Trihood to create a brand identity that lives beyond the screen—with soul, story, and strength.
+            Partner with Trihood to create a brand identity that lives beyond the screen, with soul, story, and strength.
           </p>
           <Link
             href="/contact"

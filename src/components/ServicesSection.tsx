@@ -8,7 +8,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const services = [
   {
     title: "Video Production",
-    description: "From concept to screen—cinematic films, ads & visual storytelling.",
+    description: "From concept to screen, cinematic films, ads & visual storytelling.",
     video: "/videos/videoproduction.mp4",
     link: "/services/video-production",
   },

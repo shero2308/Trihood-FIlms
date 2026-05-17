@@ -121,7 +121,7 @@ const SocialMediaMarketingPage = () => {
           <p className="text-gray-400 text-lg leading-relaxed">
             We merge visual storytelling with digital strategy. Our team curates
             a content pipeline that blends engagement, design, and platform fluency.
-            From production to posting—we make content that moves.
+            From production to posting, we make content that moves.
           </p>
         </motion.div>
       </section>

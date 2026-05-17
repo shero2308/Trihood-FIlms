@@ -106,7 +106,7 @@ const AboutUs = () => {
         <div className="grid md:grid-cols-2 gap-12">
           {[{
             name: "Rituraj Anand",
-            quote: `"Ideas don’t just speak — they inspire change."`,
+            quote: `"Ideas don't just speak, they inspire change."`,
             bio: `As a co-founder of Trihood Films, Rituraj brings a sharp visual eye and deep experience in creative direction. His expertise lies in orchestrating compelling visuals that elevate stories and bring out raw emotion through the lens.`,
             image: RiturajImage,
             links: {
